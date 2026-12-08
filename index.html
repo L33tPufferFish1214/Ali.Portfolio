@@ -97,7 +97,7 @@
                     <!-- Name -->
                     <div class="name-wrapper reveal reveal-up" style="--d: 200ms; --dur: 900ms">
                         <span class="name-accent"></span>
-                        <h1 class="glitch" data-text="Ali H. Abdelmaabood">Ali H. Abdelmaabood</h1>
+                        <h1>Ali H. Abdelmaabood</h1>
                     </div>
 
                     <!-- Typewriter role line -->
@@ -142,7 +142,7 @@
                     <!-- Launchers: open the bottom sheets -->
                     <div class="launchers reveal reveal-up" style="--d: 600ms; --dur: 900ms">
                         <button class="launcher" type="button" data-open="experienceSheet">
-                            <span class="launcher-kicker">5 roles</span>
+                            <span class="launcher-kicker">6 roles</span>
                             <span class="launcher-title">Experience</span>
                             <span class="launcher-sub">Data analytics, partnerships, leadership</span>
                             <span class="launcher-cta">View experience <span aria-hidden="true">→</span></span>
@@ -215,8 +215,37 @@
             <div class="sheet-list">
 
                 <article class="item">
+                    <div class="item-meta"><span class="item-tag">Data Engineering</span><span>Aug 2026 – Present</span></div>
+                    <h3>Business Application Intern</h3>
+                    <p class="item-sub">Campus Store, University of Utah · Salt Lake City, UT</p>
+                    <ul class="item-bullets">
+                        <li>Built an <strong>Open to Buy planning tool in NetSuite</strong> projected to save the store $50,000 a year.</li>
+                        <li>Designed a <strong>saved-search data pipeline</strong> tracking 9 business metrics across 6 store locations.</li>
+                        <li>Audited an undocumented POS system ahead of a vendor migration.</li>
+                    </ul>
+                    <button class="more-btn" type="button">More details →</button>
+                    <template class="item-detail">
+                        <div class="gallery">
+                            <figure class="ph" data-label="Workplace photo"><img src="assets/experience/campus-store-1.jpg" alt="Campus Store, University of Utah" onerror="this.remove()"><figcaption>assets/experience/campus-store-1.jpg</figcaption></figure>
+                            <figure class="ph" data-label="Achievement photo"><img src="assets/experience/campus-store-2.jpg" alt="" onerror="this.remove()"><figcaption>assets/experience/campus-store-2.jpg</figcaption></figure>
+                        </div>
+                        <h4>Open to Buy</h4>
+                        <p>Projected to save the campus store $50,000 a year by building an Open to Buy planning tool in NetSuite (SuiteScript Suitelet) that ties merchandise buys to live sales, inventory, and receiving data. This was my first SuiteScript project.</p>
+                        <h4>Data pipeline and dashboard</h4>
+                        <p>Gave managers one source for 9 business metrics (sales $ and units, received $ and units, straight margin, open orders, inventory $ and units) across 6 retail and concession locations by building a 4-search NetSuite pipeline (Transaction, Inventory, Receiving, plus a directory search that links them) that feeds an Excel dashboard filterable by department, category, and brand.</p>
+                        <p>Produced accurate revenue, COGS, and margin figures by mapping POS Cash Sale lines to their GL accounts, filtering out test transactions and non-retail units, and moving every search from Sandbox to Production.</p>
+                        <p>Trained staff on the reporting system with a branded walkthrough presentation of each search.</p>
+                        <h4>POS audit</h4>
+                        <p>Scoped the replacement of the store's NetSuite POS at 2 locations by tracing its integrations through System Notes saved searches, after the person who originally set it up had left without documentation.</p>
+                        <h4>Grad Pack checkout</h4>
+                        <p>Rebuilt the Grad Pack checkout on the store's NetSuite SuiteCommerce site, covering 4 degree packages and 4 bundle tiers, so each pack enters the cart as a grouped unit.</p>
+                        <div class="project-tags"><span>NetSuite</span><span>SuiteScript</span><span>Saved Searches</span><span>Data Engineering</span><span>Excel</span><span>SuiteCommerce</span></div>
+                    </template>
+                </article>
+
+                <article class="item">
                     <div class="item-meta"><span class="item-tag">Data Analytics</span><span>April 2026 – Present</span></div>
-                    <h3>Data Analytics & University Engagement Intern</h3>
+                    <h3>Data Analytics &amp; University Engagement Intern</h3>
                     <p class="item-sub">COS Dean's Office, University of Utah · Salt Lake City, UT</p>
                     <ul class="item-bullets">
                         <li><strong>Engineering a Python and SQL data pipeline</strong> to aggregate and standardize siloed university data across departments and platforms.</li>
@@ -226,16 +255,16 @@
                     <button class="more-btn" type="button">More details →</button>
                     <template class="item-detail">
                         <div class="gallery">
-                            <figure class="ph" data-label="Workplace photo"><img src="assets/experience/cos-1.jpg" alt="College of Science Dean's Office" onerror="this.remove()"><figcaption>assets/experience/cos-1.jpg</figcaption></figure>
-                            <figure class="ph" data-label="Achievement photo"><img src="assets/experience/cos-2.jpg" alt="" onerror="this.remove()"><figcaption>assets/experience/cos-2.jpg</figcaption></figure>
+                            <figure class="ph" data-label="Screenshot"><img src="assets/experience/cos-1.webp" alt="College of Science student resource hub home page" onerror="this.remove()"><figcaption>assets/experience/cos-1.webp</figcaption></figure>
+                            <figure class="ph" data-label="Screenshot"><img src="assets/experience/cos-2.webp" alt="College of Science resource directory" onerror="this.remove()"><figcaption>assets/experience/cos-2.webp</figcaption></figure>
                         </div>
                         <h4>The data pipeline</h4>
-                        <p>University data lives in separate departments and platforms, each with its own format. I'm building a Python and SQL pipeline that pulls those sources together and standardizes them, so the information is accessible and usable in one place instead of scattered across systems.</p>
+                        <p>Gave the Dean's Office one place to find university data by building a Python and SQL pipeline that pulls departmental sources into one standardized format.</p>
                         <h4>Recruitment outreach</h4>
-                        <p>I reach out to new and existing high school partners to grow the College of Science's recruitment pipeline. That means re-establishing lapsed relationships and identifying schools with strong emerging science programs.</p>
+                        <p>Built STEM teacher and club-lead contact lists across school districts with a Python scraper that crawls district websites and writes one Excel sheet per district, then used them to re-open lapsed high school partnerships and find schools with strong emerging science programs.</p>
                         <h4>Student programming</h4>
-                        <p>I coordinate residential student programming events with Housing, from planning through on-site execution across campus.</p>
-                        <div class="project-tags"><span>Python</span><span>SQL</span><span>Data Engineering</span><span>Outreach</span></div>
+                        <p>Planned 6 recurring events across 2 College of Science living learning communities, and rewrote their learning outcomes so they could be measured, after review by the Director of Living Learning Programs.</p>
+                        <div class="project-tags"><span>Python</span><span>SQL</span><span>Data Engineering</span><span>Web Scraping</span><span>Outreach</span></div>
                     </template>
                 </article>
 
@@ -244,7 +273,7 @@
                     <h3>Alumni Chapter Event Intern – Data Science and Engagement</h3>
                     <p class="item-sub">University of Utah · Salt Lake City, UT</p>
                     <ul class="item-bullets">
-                        <li><strong>Managed and cleaned large alumni datasets</strong> using <strong>R and Excel</strong>.</li>
+                        <li><strong>Cleaned ~1,000 rows</strong> of alumni engagement, donation, and demographic data in <strong>R and Excel</strong>.</li>
                         <li><strong>Built logistic regression models</strong> relating event attendance to donation likelihood.</li>
                         <li>Supported on-site coordination for Alumni Chapter events.</li>
                     </ul>
@@ -254,23 +283,23 @@
                             <figure class="ph" data-label="Workplace photo"><img src="assets/experience/alumni-1.jpg" alt="University of Utah Alumni event" onerror="this.remove()"><figcaption>assets/experience/alumni-1.jpg</figcaption></figure>
                             <figure class="ph" data-label="Achievement photo"><img src="assets/experience/alumni-2.jpg" alt="" onerror="this.remove()"><figcaption>assets/experience/alumni-2.jpg</figcaption></figure>
                         </div>
-                        <h4>Cleaning the data</h4>
-                        <p>I worked with large alumni datasets: engagement logs, donation records, and demographic data. Using R and Excel, I cleaned and prepared them so they were ready for statistical analysis.</p>
                         <h4>Modeling donations</h4>
-                        <p>I ran logistic regression models to evaluate the relationship between event attendance and the likelihood of donating, and built visualizations to measure philanthropic behavior and chapter impact.</p>
+                        <p>Measured how event attendance relates to donation likelihood by cleaning ~1,000 rows of engagement, donation, and demographic data in R and Excel and fitting logistic regression models.</p>
+                        <p>Made the case for collecting more data by generating a synthetic dataset that showed staff how 3,000 more rows would steady the model's predictions.</p>
+                        <p>Measured chapter impact with visualizations of giving patterns.</p>
                         <h4>Events</h4>
-                        <p>I also helped coordinate Alumni Chapter events on-site, making sure graduates and stakeholders had a positive experience.</p>
-                        <div class="project-tags"><span>R</span><span>Excel</span><span>Logistic Regression</span><span>Data Cleaning</span></div>
+                        <p>Coordinated Alumni Chapter events on site for graduates and stakeholders.</p>
+                        <div class="project-tags"><span>R</span><span>Excel</span><span>Logistic Regression</span><span>Data Cleaning</span><span>Data Visualization</span></div>
                     </template>
                 </article>
 
                 <article class="item">
-                    <div class="item-meta"><span class="item-tag">Partnerships</span><span>July 2025 – Aug 2025</span></div>
+                    <div class="item-meta"><span class="item-tag">Partnerships</span><span>June 2025 – Aug 2025</span></div>
                     <h3>AAST Management – Sponsor and Partnership Management</h3>
-                    <p class="item-sub">Freelance Commission · Cairo, Egypt</p>
+                    <p class="item-sub">Arab Academy for Science, Technology and Maritime Transport (AAST), Freelance · El Alamein, Egypt</p>
                     <ul class="item-bullets">
-                        <li><strong>Managed communication and partnerships</strong> with event sponsors.</li>
-                        <li><strong>Secured participation from prominent influencers</strong> to promote the event.</li>
+                        <li><strong>Secured 3 event sponsors</strong>, including Shell Egypt.</li>
+                        <li><strong>Recruited prominent influencers</strong> to promote the event.</li>
                     </ul>
                     <button class="more-btn" type="button">More details →</button>
                     <template class="item-detail">
@@ -279,41 +308,44 @@
                             <figure class="ph" data-label="Achievement photo"><img src="assets/experience/aast-2.jpg" alt="" onerror="this.remove()"><figcaption>assets/experience/aast-2.jpg</figcaption></figure>
                         </div>
                         <h4>Sponsor relationships</h4>
-                        <p>I was the point of contact with the event's sponsors, keeping communication professional and coordination on schedule.</p>
+                        <p>Secured 3 event sponsors, the largest being Shell Egypt, by serving as their point of contact and keeping communication and deliverables on schedule.</p>
                         <h4>Influencer outreach</h4>
-                        <p>I reached out to and secured prominent influencers to promote the event, which grew its reach and audience engagement.</p>
+                        <p>Grew the event's reach by recruiting prominent influencers to promote it.</p>
                         <div class="project-tags"><span>Partnerships</span><span>Sponsorship</span><span>Marketing</span></div>
                     </template>
                 </article>
 
                 <article class="item">
                     <div class="item-meta"><span class="item-tag">Leadership</span><span>Aug 2024 – June 2025</span></div>
-                    <h3>Hall Council – Representative & Event Organizer</h3>
-                    <p class="item-sub">UAC · Incheon, South Korea</p>
+                    <h3>Event Coordinator</h3>
+                    <p class="item-sub">UAC (University of Utah Asia Campus) · Incheon, South Korea</p>
                     <ul class="item-bullets">
-                        <li><strong>Coordinated event planning</strong> for high-density residential facilities.</li>
+                        <li><strong>Chose and planned events for ~80 residents</strong> using resident surveys and attendance tracking.</li>
                         <li>Handled <strong>last-minute logistics and technical troubleshooting</strong> during live events.</li>
                     </ul>
                     <button class="more-btn" type="button">More details →</button>
                     <template class="item-detail">
                         <div class="gallery">
-                            <figure class="ph" data-label="Event photo"><img src="assets/experience/hall-1.jpg" alt="Hall Council event" onerror="this.remove()"><figcaption>assets/experience/hall-1.jpg</figcaption></figure>
+                            <figure class="ph" data-label="Event photo"><img src="assets/experience/hall-1.jpg" alt="Residential hall event" onerror="this.remove()"><figcaption>assets/experience/hall-1.jpg</figcaption></figure>
                             <figure class="ph" data-label="Achievement photo"><img src="assets/experience/hall-2.jpg" alt="" onerror="this.remove()"><figcaption>assets/experience/hall-2.jpg</figcaption></figure>
                         </div>
+                        <h4>Using data to plan</h4>
+                        <p>Chose events for ~80 residents in high-density residential halls based on resident surveys and attendance tracking from past events.</p>
                         <h4>Planning</h4>
-                        <p>I planned events for high-density residential halls: room reservations, material preparation, and on-site registration.</p>
+                        <p>Ran event logistics from start to finish: room reservations, material preparation, and on-site registration.</p>
                         <h4>Running live events</h4>
-                        <p>When plans changed at the last minute or tech failed mid-event, I handled the logistics and troubleshooting so guests had a seamless experience.</p>
-                        <div class="project-tags"><span>Event Planning</span><span>Leadership</span><span>Logistics</span></div>
+                        <p>Kept live events on track by handling last-minute changes and technical failures as they happened.</p>
+                        <div class="project-tags"><span>Event Planning</span><span>Surveys</span><span>Attendance Tracking</span><span>Logistics</span></div>
                     </template>
                 </article>
 
                 <article class="item">
                     <div class="item-meta"><span class="item-tag">Management</span><span>Aug 2023 – Dec 2024</span></div>
                     <h3>Student Services Manager – Management and Planning</h3>
-                    <p class="item-sub">UAC · Incheon, South Korea</p>
+                    <p class="item-sub">UAC (University of Utah Asia Campus) · Incheon, South Korea</p>
                     <ul class="item-bullets">
-                        <li>Acted as the <strong>primary point of contact</strong> for student and assistant inquiries.</li>
+                        <li><strong>Managed inventory</strong> by tracking item purchases and sales in a spreadsheet.</li>
+                        <li>Served as <strong>primary point of contact</strong> for student and assistant inquiries.</li>
                         <li>Led the <strong>planning and execution of large-scale community events</strong>.</li>
                     </ul>
                     <button class="more-btn" type="button">More details →</button>
@@ -322,13 +354,13 @@
                             <figure class="ph" data-label="Workplace photo"><img src="assets/experience/uac-1.jpg" alt="UAC campus" onerror="this.remove()"><figcaption>assets/experience/uac-1.jpg</figcaption></figure>
                             <figure class="ph" data-label="Achievement photo"><img src="assets/experience/uac-2.jpg" alt="" onerror="this.remove()"><figcaption>assets/experience/uac-2.jpg</figcaption></figure>
                         </div>
+                        <h4>Inventory management</h4>
+                        <p>Kept item stock accurate by logging every purchase and sale in an inventory tracking sheet and using it to decide what to restock.</p>
                         <h4>Student services</h4>
-                        <p>I was the primary point of contact for student and assistant inquiries, resolving issues and giving high-level service to a diverse campus community.</p>
-                        <h4>Leadership</h4>
-                        <p>I provided consistent leadership and clear communication to build a positive, collaborative student environment.</p>
+                        <p>Resolved student and assistant inquiries as the primary point of contact for a diverse campus community.</p>
                         <h4>Community events</h4>
-                        <p>I led the planning and execution of large-scale community events, increasing student participation through targeted outreach and collaborative programming.</p>
-                        <div class="project-tags"><span>Management</span><span>Customer Service</span><span>Event Planning</span></div>
+                        <p>Raised student participation in large-scale community events through targeted outreach and collaborative programming.</p>
+                        <div class="project-tags"><span>Inventory Management</span><span>Management</span><span>Customer Service</span><span>Event Planning</span></div>
                     </template>
                 </article>
 
@@ -361,8 +393,8 @@
                     <button class="more-btn" type="button">More details →</button>
                     <template class="item-detail">
                         <div class="gallery">
-                            <figure class="ph" data-label="Screenshot"><img src="assets/college-science-preview.png" alt="College of Science Student Resource Guide preview" onerror="this.remove()"><figcaption>assets/college-science-preview.png</figcaption></figure>
-                            <figure class="ph" data-label="Screenshot"><img src="assets/projects/cos-guide-2.jpg" alt="" onerror="this.remove()"><figcaption>assets/projects/cos-guide-2.jpg</figcaption></figure>
+                            <figure class="ph" data-label="Screenshot"><img src="assets/experience/cos-1.webp" alt="College of Science Student Resource Guide home page" onerror="this.remove()"><figcaption>assets/experience/cos-1.webp</figcaption></figure>
+                            <figure class="ph" data-label="Screenshot"><img src="assets/experience/cos-2.webp" alt="College of Science Student Resource Guide directory" onerror="this.remove()"><figcaption>assets/experience/cos-2.webp</figcaption></figure>
                         </div>
                         <ul class="project-outcomes">
                             <li><span>Built</span><ul class="project-subpoints">
